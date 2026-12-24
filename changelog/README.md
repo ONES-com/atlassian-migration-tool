@@ -2,10 +2,28 @@
 
 This changelog tracks public ONES Migration Tool releases distributed through this repository.
 
-| Version | First GitHub availability | Package status |
+| Version | First GitHub availability | Package and compatibility |
 | --- | --- | --- |
-| [v3.0.1](./v3.0.1.md) | 2026-11-06 | Current Linux AMD64 package; requires ONES 7.80.0 or later |
-| [v3.0.0](./v3.0.0.md) | 2026-11-06 | Previous release; start of independent tool versioning |
+| [v3.6.0](./v3.6.0.md) | 2026-12-17 | Current Linux AMD64 release. ONES Self-Hosted 7.89.0 or later recommended. |
+| [v3.5.3](https://github.com/ONES-com/atlassian-migration-tool/releases/tag/v3.5.3) | 2026-12-10 | ONES Self-Hosted 7.89.0 or later recommended. |
+| [v3.5.2](https://github.com/ONES-com/atlassian-migration-tool/releases/tag/v3.5.2) | 2026-12-10 | ONES Self-Hosted 7.89.0 or later recommended. |
+| [v3.5.1](https://github.com/ONES-com/atlassian-migration-tool/releases/tag/v3.5.1) | 2026-12-09 | ONES Self-Hosted 7.89.0 or later recommended. |
+| [v3.5.0](https://github.com/ONES-com/atlassian-migration-tool/releases/tag/v3.5.0) | 2026-12-09 | ONES Self-Hosted 7.89.0 or later recommended. |
+| [v3.4.2](https://github.com/ONES-com/atlassian-migration-tool/releases/tag/v3.4.2) | 2026-12-08 | ONES Self-Hosted 7.89.0 or later recommended. |
+| [v3.4.1](https://github.com/ONES-com/atlassian-migration-tool/releases/tag/v3.4.1) | 2026-12-08 | ONES Self-Hosted 7.89.0 or later recommended. |
+| [v3.4.0](https://github.com/ONES-com/atlassian-migration-tool/releases/tag/v3.4.0) | 2026-12-08 | ONES Self-Hosted 7.89.0 or later recommended. |
+| [v3.3.1](https://github.com/ONES-com/atlassian-migration-tool/releases/tag/v3.3.1) | 2026-11-25 | ONES Self-Hosted 7.80.0 or later recommended. |
+| [v3.3.0](https://github.com/ONES-com/atlassian-migration-tool/releases/tag/v3.3.0) | 2026-11-24 | ONES Self-Hosted 7.80.0 or later recommended. |
+| [v3.2.4](https://github.com/ONES-com/atlassian-migration-tool/releases/tag/v3.2.4) | 2026-11-17 | ONES Self-Hosted 7.80.0 or later recommended. |
+| [v3.2.3](https://github.com/ONES-com/atlassian-migration-tool/releases/tag/v3.2.3) | 2026-11-17 | ONES Self-Hosted 7.80.0 or later recommended. |
+| [v3.2.2](https://github.com/ONES-com/atlassian-migration-tool/releases/tag/v3.2.2) | 2026-11-17 | ONES Self-Hosted 7.80.0 or later recommended. |
+| [v3.2.1](https://github.com/ONES-com/atlassian-migration-tool/releases/tag/v3.2.1) | 2026-11-17 | ONES Self-Hosted 7.80.0 or later recommended. |
+| [v3.2.0](https://github.com/ONES-com/atlassian-migration-tool/releases/tag/v3.2.0) | 2026-11-17 | ONES Self-Hosted 7.80.0 or later recommended. |
+| [v3.1.2](https://github.com/ONES-com/atlassian-migration-tool/releases/tag/v3.1.2) | 2026-11-12 | ONES Self-Hosted 7.80.0 or later recommended. |
+| [v3.1.1](https://github.com/ONES-com/atlassian-migration-tool/releases/tag/v3.1.1) | 2026-11-10 | ONES Self-Hosted 7.80.0 or later recommended. |
+| [v3.1.0](https://github.com/ONES-com/atlassian-migration-tool/releases/tag/v3.1.0) | 2026-11-10 | ONES Self-Hosted 7.80.0 or later recommended. |
+| [v3.0.1](./v3.0.1.md) | 2026-11-06 | Requires ONES Self-Hosted 7.80.0 or later. |
+| [v3.0.0](./v3.0.0.md) | 2026-11-06 | Start of independent tool versioning. |
 | [v7.46.1](./v7.46.1.md) | 2026-11-02 | Historical 7.x release |
 | [v7.43.0](./v7.43.0.md) | 2026-10-15 | Historical 7.x release |
 | [v7.30.0](./v7.30.0.md) | 2026-09-23 | Historical 7.x release; package and checksum updated on 2026-10-08 |
